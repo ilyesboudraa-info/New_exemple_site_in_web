@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Santorini | A Beautiful Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Santorini<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#plan">Plan Your Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <p class="eyebrow">The jewel of the Aegean Sea</p>
+      <h1>Discover <span>Santorini</span></h1>
+      <p class="hero-text">
+        Whitewashed villages, blue-domed churches, and sunsets that paint the sky.
+        Welcome to one of the most breathtaking places on Earth.
+      </p>
+      <a class="btn" href="#about">Explore the island</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="White buildings and blue domes of Santorini overlooking the sea">
+      </div>
+      <div class="about-text">
+        <p class="eyebrow dark">About the place</p>
+        <h2>A island shaped by history and beauty</h2>
+        <p>
+          Santorini is a small island in the southern Aegean Sea, part of Greece's Cyclades group.
+          It was formed by a massive volcanic eruption thousands of years ago, which created its
+          dramatic cliffs and the famous caldera — a sea-filled crater surrounded by towering rock walls.
+        </p>
+        <p>
+          Today, Santorini is known for its charming villages like Oia and Fira, delicious Mediterranean
+          food, unique black-sand beaches, and some of the most unforgettable sunsets in the world.
+          Whether you love history, nature, or simply relaxing by the sea, Santorini has something special for you.
+        </p>
+        <div class="facts">
+          <div class="fact">
+            <span class="fact-number" data-target="15">0</span>
+            <span class="fact-label">Villages to explore</span>
+          </div>
+          <div class="fact">
+            <span class="fact-number" data-target="300">0</span>
+            <span class="fact-label">Sunny days a year</span>
+          </div>
+          <div class="fact">
+            <span class="fact-number" data-target="3600">0</span>
+            <span class="fact-label">Years of history</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="section section-soft" id="highlights">
+    <div class="container">
+      <p class="eyebrow dark center">What to see</p>
+      <h2 class="section-title">Island highlights</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3>The Oia Sunset</h3>
+          <p>Watch the sun dip below the horizon from the cliffs of Oia. It's a daily moment that brings travelers together from around the world.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg>
+          </div>
+          <h3>Blue-Domed Churches</h3>
+          <p>The iconic white churches with bright blue domes are the symbol of Santorini and a perfect glimpse into Cycladic architecture.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 16c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/><path d="M2 20c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/><path d="M8 13l4-8 4 8"/></svg>
+          </div>
+          <h3>Volcanic Beaches</h3>
+          <p>Relax on unique beaches with red and black volcanic sand, a reminder of the island's powerful natural origins.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <p class="eyebrow dark center">Gallery</p>
+      <h2 class="section-title">A glimpse of paradise</h2>
+      <div class="gallery">
+        <figure class="gallery-item large">
+          <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=1200&q=80" alt="Santorini coastline with white buildings at sunset">
+          <figcaption>Sunset over the caldera</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=800&q=80" alt="Narrow street in Santorini with traditional architecture">
+          <figcaption>Charming village streets</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Blue sea and Greek island view">
+          <figcaption>The Aegean blue</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan / CTA -->
+  <section class="section plan" id="plan">
+    <div class="container plan-box">
+      <div>
+        <p class="eyebrow">Plan your visit</p>
+        <h2>Ready to experience Santorini?</h2>
+        <p>The best time to visit is from April to October, when the weather is warm and the island is full of life. Pack light, bring your camera, and get ready for an unforgettable adventure.</p>
+      </div>
+      <div class="plan-tip">
+        <p class="tip-label">Quick tip</p>
+        <p id="tipText">Visit Oia early in the morning to enjoy the views before the crowds arrive.</p>
+        <button class="btn btn-light" id="tipBtn" type="button">Show another tip</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="logo">Santorini<span>.</span></p>
+      <p>Ilyes Boudraa during learning free course scrimba &mdash; made with HTML, CSS &amp; JavaScript.</p>
+      <a class="back-top" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
